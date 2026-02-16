@@ -1,0 +1,15 @@
+create table if not exists electronics_load_test(
+load_test_id bigint not null,
+os_id bigint null,
+test_name varchar(255) null,
+test_type varchar(255) null,
+total_virtual_users bigint null,
+concurrent_users bigint null,
+requests_per_second bigint null,
+avg_response_time_ms bigint null,
+max_response_time_ms bigint null,
+error_rate_percent bigint null,
+throughput_mbps bigint null,
+test_start_time varchar(255) null,
+test_end_time varchar(255) null,
+constraint electronics_load_test_pk primary key(load_test_id));
